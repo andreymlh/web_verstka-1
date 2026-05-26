@@ -1,6 +1,6 @@
 @import url("https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap");
 
-*{
+* {
     padding: 0;
     margin: 0;
     font-family: 'Roboto', sans-serif;
@@ -107,5 +107,75 @@ nav{
 
     .menu li a.contacts{
         margin-right: 0px;
-    }   
+    }
+    /* main     */
+    .intro {
+        margin-top: 0;
+        display: block;
+        max-width: 100%;
+    }
+    .intro-img {
+        background-position: bottom 50px right 100px;
+    }
+    .intro .intro-text {
+        position: relative;
+        font-size: 35px;
+        right: -10px;
+        top: 95px;
+    }
+    .intro .intro-contacts {
+        right: 0;
+        padding: 20px 10px;
+        position: relative;
+    }
+    .intro-contacts i {
+        margin-right: 5px;
+    }
+    .intro-contacts p {
+        font-size: 13px;
+    }
+}
+
+/* main */
+.wrapper {
+    margin: 0 auto;
+    max-width: 1100px;
+    width: 100%;
+}
+.intro {
+    margin-top: 25px;
+    display: flex;
+    justify-content: flex-end;
+
+}
+.intro-img {
+    background: url(img/room.jpg) center / cover no-repeat;
+    width: 1100px;
+    height: 640px;
+}
+.intro .intro-text {
+    position: absolute;
+    font-size: 62px;
+    right: 750px;
+    top: 220px;
+}
+.intro-contacts {
+    background-color: #ffcc01;
+    max-width: 590px;
+    position: absolute;
+    right: 220px;
+    top: 634px;
+    display: flex;
+    gap: 12px;
+    justify-content: space-between;
+    padding: 30px 50px;
+    border-radius: 7px;
+}
+.intro-contacts i {
+    color: #fff;
+    margin-right: 5px;
+}
+.intro-contacts p {
+    font-size: 18px;
+    margin-right: 30px;
 }
